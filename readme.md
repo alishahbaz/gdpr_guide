@@ -42,11 +42,11 @@ graph LR
 
 | Page | Description |
 |------|-------------|
-| [Home](https://github.com/<your-username>/<your-repo>/wiki) | Landing page & overview |
-| [The Basics](https://github.com/<your-username>/<your-repo>/wiki/The-Basics) | Scope, personal data, penalties |
-| [The 7 Core Principles](https://github.com/<your-username>/<your-repo>/wiki/The-7-Core-Principles) | The rules of the road |
-| [Your 8 Data Subject Rights](https://github.com/<your-username>/<your-repo>/wiki/Your-8-Data-Subject-Rights) | Your powers as a data subject |
-| [Organization Duties](https://github.com/<your-username>/<your-repo>/wiki/Organization-Duties) | What companies must do |
+| [Home](https://github.com/alishahbaz/gdpr_guide/wiki) | Landing page & overview |
+| [The Basics](https://github.com/alishahbaz/gdpr_guide/wiki/The-Basics) | Scope, personal data, penalties |
+| [The 7 Core Principles](https://github.com/alishahbaz/gdpr_guide/wiki/The-7-Core-Principles) | The rules of the road |
+| [Your 8 Data Subject Rights](https://github.com/alishahbaz/gdpr_guide/wiki/Your-8-Data-Subject-Rights) | Your powers as a data subject |
+| [Organization Duties](https://github.com/alishahbaz/gdpr_guide/wiki/Organization-Duties) | What companies must do |
 
 > 💡 Replace `<your-username>/<your-repo>` with your actual repo path, or simply use the **Wiki tab** for clickable navigation.
 
