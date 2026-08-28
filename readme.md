@@ -69,7 +69,7 @@ graph LR
 
 1. **Clone** (if you want to contribute):
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
+   git clone https://github.com/alishahbaz/gdpr_guide.git
    cd gdpr-for-beginners
    ```
 2. **Read** → head to the **Wiki** tab (no build step, no dependencies).
